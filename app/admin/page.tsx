@@ -111,7 +111,18 @@ export default function Admin() {
         fetch('/api/custom', { method: 'PUT', headers, body: JSON.stringify(customBody) }),
       ]);
       if (a.ok && b.ok) {
-        setStatus('✅ Tersimpan! Website sudah memakai data terbaru.');
+        setStatus('✅ Tersimpan! Mencadangkan ke GitHub...');
+        try {
+          const g = await fetch('/api/backup', { method: 'POST' });
+          const j = await g.json().catch(() => ({}));
+          setStatus(
+            g.ok
+              ? '✅ Tersimpan dan sudah dicadangkan ke GitHub.'
+              : `✅ Tersimpan, tapi cadangan GitHub gagal: ${j.error ?? g.status}`
+          );
+        } catch {
+          setStatus('✅ Tersimpan, tapi cadangan GitHub gagal (tidak bisa terhubung).');
+        }
       } else if (a.status === 401 || b.status === 401) {
         setStatus('❌ Sesi habis. Klik Keluar lalu login lagi (cek juga ADMIN_SECRET di Vercel).');
       } else if ([a.status, b.status].some(s => s === 404 || s === 405)) {
