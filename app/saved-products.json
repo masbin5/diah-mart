@@ -1,0 +1,676 @@
+{
+  "overrides": {
+    "21": {
+      "name": "Beras Medium 1kg",
+      "price": 16000,
+      "stock": null
+    },
+    "22": {
+      "name": "Beras Medium 5kg",
+      "price": 76000,
+      "stock": null
+    },
+    "23": {
+      "name": "Beras Premium 5kg",
+      "price": 85000,
+      "stock": null
+    },
+    "24": {
+      "name": "Gula Pasir 1kg",
+      "price": 19000,
+      "stock": null
+    },
+    "25": {
+      "name": "Minyak Goreng Sunco 1 Liter",
+      "price": 24000,
+      "stock": null
+    },
+    "26": {
+      "name": "Minyak Goreng Sunco 2 Liter",
+      "price": 44000,
+      "stock": null
+    },
+    "27": {
+      "name": "Minyakita 1 Liter",
+      "price": 18000,
+      "stock": null
+    },
+    "28": {
+      "name": "Tepung Terigu Segitiga Biru 1kg",
+      "price": 15500,
+      "stock": null
+    },
+    "29": {
+      "name": "Tepung Terigu Cakra Kembar 1kg",
+      "price": 16500,
+      "stock": null
+    },
+    "30": {
+      "name": "Tepung Tapioka 500g",
+      "price": 8500,
+      "stock": null
+    },
+    "31": {
+      "name": "Garam Beryodium 250g",
+      "price": 4500,
+      "stock": null
+    },
+    "32": {
+      "name": "Telur Ayam Negeri 1kg",
+      "price": 31000,
+      "stock": null
+    },
+    "33": {
+      "name": "Indomie Goreng Original",
+      "price": 3500,
+      "stock": null
+    },
+    "34": {
+      "name": "Indomie Ayam Bawang",
+      "price": 3500,
+      "stock": null
+    },
+    "35": {
+      "name": "Indomie Soto Mie",
+      "price": 3500,
+      "stock": null
+    },
+    "36": {
+      "name": "Mie Sedaap Goreng",
+      "price": 3500,
+      "stock": null
+    },
+    "37": {
+      "name": "Bihun Jagung 320g",
+      "price": 9500,
+      "stock": null
+    },
+    "38": {
+      "name": "Kecap Manis Sachet 60ml",
+      "price": 3500,
+      "stock": null
+    },
+    "39": {
+      "name": "Susu Kental Manis Sachet",
+      "price": 2000,
+      "stock": null
+    },
+    "40": {
+      "name": "Teh Celup Isi 25",
+      "price": 8500,
+      "stock": null
+    },
+    "41": {
+      "name": "Kecap Manis Bango 700g",
+      "price": 21000,
+      "stock": null
+    },
+    "42": {
+      "name": "Kecap Manis Bango 950g",
+      "price": 26000,
+      "stock": null
+    },
+    "43": {
+      "name": "Saus Sambal ABC 135ml",
+      "price": 9500,
+      "stock": null
+    },
+    "44": {
+      "name": "Saus Tomat ABC 135ml",
+      "price": 9500,
+      "stock": null
+    },
+    "45": {
+      "name": "Saus Tiram Sachet",
+      "price": 3500,
+      "stock": null
+    },
+    "46": {
+      "name": "Royco Ayam 100g",
+      "price": 6500,
+      "stock": null
+    },
+    "47": {
+      "name": "Royco Sapi 100g",
+      "price": 6500,
+      "stock": null
+    },
+    "48": {
+      "name": "Masako Ayam 100g",
+      "price": 6500,
+      "stock": null
+    },
+    "49": {
+      "name": "Ladaku Merica Bubuk 4g",
+      "price": 2500,
+      "stock": null
+    },
+    "50": {
+      "name": "Ketumbar Bubuk 25g",
+      "price": 4500,
+      "stock": null
+    },
+    "51": {
+      "name": "Bawang Putih 250g",
+      "price": 12000,
+      "stock": null
+    },
+    "52": {
+      "name": "Bawang Merah 250g",
+      "price": 14000,
+      "stock": null
+    },
+    "53": {
+      "name": "Cabai Merah 250g",
+      "price": 18000,
+      "stock": null
+    },
+    "54": {
+      "name": "Cabai Rawit 250g",
+      "price": 19000,
+      "stock": null
+    },
+    "55": {
+      "name": "Tepung Maizena 150g",
+      "price": 7500,
+      "stock": null
+    },
+    "56": {
+      "name": "Tepung Beras 500g",
+      "price": 8500,
+      "stock": null
+    },
+    "57": {
+      "name": "Margarin Blue Band 200g",
+      "price": 12000,
+      "stock": null
+    },
+    "58": {
+      "name": "Santan Instan Kara 65ml",
+      "price": 5000,
+      "stock": null
+    },
+    "59": {
+      "name": "Cuka Makan 150ml",
+      "price": 6000,
+      "stock": null
+    },
+    "60": {
+      "name": "Bumbu Racik Ayam Goreng",
+      "price": 4500,
+      "stock": null
+    },
+    "61": {
+      "name": "Sunlight Jeruk Nipis 210ml",
+      "price": 7000,
+      "stock": null
+    },
+    "62": {
+      "name": "Sunlight Jeruk Nipis 400ml",
+      "price": 12500,
+      "stock": null
+    },
+    "63": {
+      "name": "Mama Lemon 400ml",
+      "price": 11000,
+      "stock": null
+    },
+    "64": {
+      "name": "Rinso Deterjen Bubuk 400g",
+      "price": 11500,
+      "stock": null
+    },
+    "65": {
+      "name": "Daia Deterjen Bubuk 400g",
+      "price": 10000,
+      "stock": null
+    },
+    "66": {
+      "name": "So Klin Deterjen Bubuk 400g",
+      "price": 10500,
+      "stock": null
+    },
+    "67": {
+      "name": "Molto Pewangi Pakaian 250ml",
+      "price": 11000,
+      "stock": null
+    },
+    "68": {
+      "name": "Downy Pewangi Pakaian 250ml",
+      "price": 13000,
+      "stock": null
+    },
+    "69": {
+      "name": "Wipol Pembersih Lantai 750ml",
+      "price": 17500,
+      "stock": null
+    },
+    "70": {
+      "name": "Super Pell Pembersih Lantai 750ml",
+      "price": 16000,
+      "stock": null
+    },
+    "71": {
+      "name": "Baygon Semprot 400ml",
+      "price": 30000,
+      "stock": null
+    },
+    "72": {
+      "name": "Obat Nyamuk Bakar 1 Pack",
+      "price": 6500,
+      "stock": null
+    },
+    "73": {
+      "name": "Tisu Wajah 250 Sheets",
+      "price": 12500,
+      "stock": null
+    },
+    "74": {
+      "name": "Tisu Toilet 1 Roll",
+      "price": 5500,
+      "stock": null
+    },
+    "75": {
+      "name": "Sabun Mandi Lifebuoy Batang",
+      "price": 5500,
+      "stock": null
+    },
+    "76": {
+      "name": "Sabun Mandi Lux Batang",
+      "price": 6000,
+      "stock": null
+    },
+    "77": {
+      "name": "Pasta Gigi Pepsodent 75g",
+      "price": 9000,
+      "stock": null
+    },
+    "78": {
+      "name": "Sikat Gigi",
+      "price": 5500,
+      "stock": null
+    },
+    "79": {
+      "name": "Spons Cuci Piring",
+      "price": 4500,
+      "stock": null
+    },
+    "80": {
+      "name": "Kantong Sampah Ukuran Sedang",
+      "price": 10500,
+      "stock": null
+    },
+    "81": {
+      "name": "Indomie Rendang",
+      "price": 3500,
+      "stock": null
+    },
+    "82": {
+      "name": "Indomie Mi Goreng Aceh",
+      "price": 3500,
+      "stock": null
+    },
+    "83": {
+      "name": "Indomie Ayam Geprek",
+      "price": 3500,
+      "stock": null
+    },
+    "84": {
+      "name": "Indomie Goreng Jumbo",
+      "price": 4500,
+      "stock": null
+    },
+    "85": {
+      "name": "Indomie Rendang Jumbo",
+      "price": 4500,
+      "stock": null
+    },
+    "86": {
+      "name": "Minyak Goreng Filma 2 Liter",
+      "price": 42000,
+      "stock": null
+    },
+    "87": {
+      "name": "Minyak Goreng Kunci Mas 2 Liter",
+      "price": 42000,
+      "stock": null
+    },
+    "88": {
+      "name": "Minyakita 2 Liter",
+      "price": 353000,
+      "stock": null
+    },
+    "101": {
+      "name": "Nugget Soeco 1kg",
+      "price": 34000,
+      "stock": null
+    },
+    "102": {
+      "name": "Nugget Soeco 500g",
+      "price": 18000,
+      "stock": null
+    },
+    "103": {
+      "name": "Nugget Ayam Crispy Soeco 225g",
+      "price": 12000,
+      "stock": null
+    },
+    "104": {
+      "name": "Nugget Kanzler",
+      "price": 40000,
+      "stock": null
+    },
+    "105": {
+      "name": "Nugget Champ 235g",
+      "price": 18000,
+      "stock": null
+    },
+    "106": {
+      "name": "Nugget Bartoz 500g",
+      "price": 24000,
+      "stock": null
+    },
+    "107": {
+      "name": "Sosis Champ",
+      "price": 18000,
+      "stock": null
+    },
+    "108": {
+      "name": "Sosis Gebooy 500g",
+      "price": 18000,
+      "stock": null
+    },
+    "109": {
+      "name": "Sosis Gebooy 420g",
+      "price": 13000,
+      "stock": null
+    },
+    "110": {
+      "name": "Sosis Muantap 500g",
+      "price": 28000,
+      "stock": null
+    },
+    "111": {
+      "name": "Bakso Sapi Warisan",
+      "price": 28000,
+      "stock": null
+    },
+    "112": {
+      "name": "Sunfish Bakso Ikan Mix 500g",
+      "price": 28000,
+      "stock": null
+    },
+    "113": {
+      "name": "Fish Roll 250g",
+      "price": 15000,
+      "stock": null
+    },
+    "114": {
+      "name": "Cedea Crab Stick",
+      "price": 18000,
+      "stock": null
+    },
+    "115": {
+      "name": "Cedea Tomyum Steamboat 300g",
+      "price": 24000,
+      "stock": null
+    },
+    "116": {
+      "name": "Gogo French Fries 1kg",
+      "price": 30000,
+      "stock": null
+    },
+    "117": {
+      "name": "KK Shoestring French Fries",
+      "price": 28000,
+      "stock": null
+    },
+    "118": {
+      "name": "Nippao Coklat 30 pcs (480g)",
+      "price": 16000,
+      "stock": null
+    },
+    "201": {
+      "name": "Indofood Racik Gule Daging",
+      "price": 2500,
+      "stock": null
+    },
+    "202": {
+      "name": "Indofood Racik Ikan Goreng",
+      "price": 2200,
+      "stock": null
+    },
+    "203": {
+      "name": "Indofood Racik Varian Lainnya",
+      "price": 2500,
+      "stock": null
+    },
+    "204": {
+      "name": "Sasa Tepung Bumbu Serbaguna 80g",
+      "price": 3000,
+      "stock": null
+    },
+    "205": {
+      "name": "Sasa Tepung Bumbu Bakwan 90g",
+      "price": 3000,
+      "stock": null
+    },
+    "206": {
+      "name": "Sasa Tepung Pisang Goreng Vanilla 210g",
+      "price": 6500,
+      "stock": null
+    },
+    "207": {
+      "name": "MamaQu Bumbu Tabur Barbeque",
+      "price": 2500,
+      "stock": null
+    },
+    "208": {
+      "name": "Kobe Nasi Goreng Poll Pedas",
+      "price": 2500,
+      "stock": null
+    },
+    "209": {
+      "name": "Delfi Chachi Minis",
+      "price": 1000,
+      "stock": null
+    },
+    "210": {
+      "name": "Minyak Goreng Sachet",
+      "price": 2000,
+      "stock": null
+    },
+    "211": {
+      "name": "Bumbu Sachet Lainnya",
+      "price": 1500,
+      "stock": null
+    },
+    "212": {
+      "name": "Sunlight Rhamno Power Sachet",
+      "price": 1000,
+      "stock": null
+    },
+    "213": {
+      "name": "Sunlight Rhamno Power Pouch 650ml",
+      "price": 9000,
+      "stock": null
+    },
+    "214": {
+      "name": "Ekonomi Pencuci Piring 650ml",
+      "price": 7000,
+      "stock": null
+    },
+    "215": {
+      "name": "So Klin Pewangi Sachet Pink",
+      "price": 1000,
+      "stock": null
+    },
+    "216": {
+      "name": "So Klin Pewangi Sachet Kuning",
+      "price": 1000,
+      "stock": null
+    },
+    "217": {
+      "name": "So Klin Softener Refill 800ml",
+      "price": 14000,
+      "stock": null
+    },
+    "218": {
+      "name": "Molto Active Fresh Sachet",
+      "price": 1000,
+      "stock": null
+    },
+    "219": {
+      "name": "Molto Active Fresh Refill 800ml",
+      "price": 14000,
+      "stock": null
+    },
+    "220": {
+      "name": "Mawar Super Laundry Black Mystique",
+      "price": 1500,
+      "stock": null
+    },
+    "221": {
+      "name": "Daia Detergen + Softener 87g",
+      "price": 5000,
+      "stock": null
+    },
+    "222": {
+      "name": "Rinso Anti Noda Sachet",
+      "price": 1000,
+      "stock": null
+    },
+    "223": {
+      "name": "Rinso Detergen Bubuk 195g",
+      "price": 4500,
+      "stock": null
+    },
+    "224": {
+      "name": "HIT Spray Aerosol 600ml",
+      "price": 25000,
+      "stock": null
+    },
+    "225": {
+      "name": "VAPE Spray Aerosol",
+      "price": 19000,
+      "stock": null
+    },
+    "226": {
+      "name": "VAPE Electric (Alat)",
+      "price": 15000,
+      "stock": null
+    },
+    "227": {
+      "name": "VAPE Electric Isi Ulang Cairan",
+      "price": 10000,
+      "stock": null
+    },
+    "228": {
+      "name": "HIT Mat",
+      "price": 1000,
+      "stock": null
+    },
+    "229": {
+      "name": "HIT Liquid Isi Ulang",
+      "price": 10000,
+      "stock": null
+    },
+    "230": {
+      "name": "HIT Good Knight Obat Nyamuk Bakar",
+      "price": 1000,
+      "stock": null
+    },
+    "231": {
+      "name": "HIT King Kong Obat Nyamuk Bakar",
+      "price": 1000,
+      "stock": null
+    },
+    "232": {
+      "name": "Stella Air Freshener Refill",
+      "price": 12000,
+      "stock": null
+    },
+    "233": {
+      "name": "Frisian Flag Energo Sachet Kecil",
+      "price": 3000,
+      "stock": null
+    },
+    "234": {
+      "name": "Frisian Flag Energo Pouch Besar",
+      "price": 10000,
+      "stock": null
+    },
+    "235": {
+      "name": "Pop Mie Cup Reguler",
+      "price": 5000,
+      "stock": null
+    },
+    "236": {
+      "name": "Cap Panda Minuman Kaleng",
+      "price": 4000,
+      "stock": null
+    },
+    "237": {
+      "name": "Minyak Kayu Putih Cap Lang 15ml",
+      "price": 7000,
+      "stock": null
+    },
+    "238": {
+      "name": "Minyak Kayu Putih Cap Lang 30ml",
+      "price": 12000,
+      "stock": null
+    },
+    "239": {
+      "name": "Mie Superior 2kg",
+      "price": 33000,
+      "stock": null
+    },
+    "240": {
+      "name": "Mie Superior 600g",
+      "price": 12000,
+      "stock": null
+    },
+    "241": {
+      "name": "Cleo Botol Kecil (1 Karton)",
+      "price": 20000,
+      "stock": null
+    },
+    "242": {
+      "name": "Aquviva Botol Kecil (1 Karton)",
+      "price": 21000,
+      "stock": null
+    }
+  },
+  "custom": [
+    {
+      "id": 1001,
+      "name": "Gentle Gen Varian Lilac bloom",
+      "category": "Rumah Tangga",
+      "price": 11000,
+      "unit": "pack",
+      "emoji": "🧼",
+      "color": "blue",
+      "stock": null
+    },
+    {
+      "id": 1002,
+      "name": "Gentle Gen Varian Cammelia bloom",
+      "category": "Rumah Tangga",
+      "price": 11000,
+      "unit": "pack",
+      "emoji": "🧼",
+      "color": "blue",
+      "stock": null
+    },
+    {
+      "id": 1003,
+      "name": "Tissue Jolly 250 sheet (4 pack)",
+      "category": "Rumah Tangga",
+      "price": 30000,
+      "unit": "pack",
+      "emoji": "🧻",
+      "color": "blue",
+      "stock": null
+    }
+  ]
+}
