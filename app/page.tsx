@@ -2,10 +2,11 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, Check, Clock3, Instagram, MapPin, Menu, Minus, Phone, Plus, Search, ShoppingBag, ShoppingBasket, Snowflake, Sparkles, Trash2, X } from 'lucide-react';
-import { STORE, categories, products } from './data';
+import { STORE, categories, products, type Product } from './data';
 
 type Cart = Record<number, number>;
 type Override = { name?: string; price?: number; stock?: number | null };
+type Item = Product & { stock?: number | null };
 
 // Nama file logo di folder /public (huruf besar/kecil harus persis sama)
 const LOGO_SRC = '/Diahmartt.png';
@@ -69,19 +70,21 @@ export default function Home() {
   const [note, setNote] = useState('');
   const [delivery, setDelivery] = useState<'Ambil di toko' | 'Tanya pengantaran'>('Ambil di toko');
   const [overrides, setOverrides] = useState<Record<number, Override>>({});
+  const [custom, setCustom] = useState<Item[]>([]);
 
-  // Ambil nama, harga, dan stok terbaru dari database (diatur lewat halaman /admin)
+  // Ambil nama, harga, stok, dan produk tambahan dari database (diatur lewat halaman /admin)
   useEffect(() => {
-    fetch('/api/products')
-      .then(r => r.json())
-      .then(setOverrides)
-      .catch(() => {}); // kalau gagal, pakai data bawaan di data.ts
+    fetch('/api/products').then(r => r.json()).then(setOverrides).catch(() => {});
+    fetch('/api/custom').then(r => r.json()).then(d => setCustom(Array.isArray(d) ? d : [])).catch(() => {});
   }, []);
 
-  const items = useMemo(() => products.map(p => {
-    const o = overrides[p.id];
-    return { ...p, name: o?.name || p.name, price: o?.price ?? p.price, stock: o?.stock ?? null };
-  }), [overrides]);
+  const items = useMemo(() => {
+    const base: Item[] = [...products, ...custom];
+    return base.map(p => {
+      const o = overrides[p.id];
+      return { ...p, name: o?.name || p.name, price: o?.price ?? p.price, stock: o?.stock ?? p.stock ?? null };
+    });
+  }, [overrides, custom]);
 
   const filtered = useMemo(() => items.filter(p => (category === 'Semua' || p.category === category) && p.name.toLowerCase().includes(search.toLowerCase())), [items, category, search]);
   const count = Object.values(cart).reduce((a, b) => a + b, 0);
